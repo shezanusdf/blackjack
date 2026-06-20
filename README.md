@@ -1,31 +1,31 @@
-# Blackjack (Console Game)
+# blackjack
 
-A simple terminal **Blackjack** game written in Python.
+blackjack is a simple terminal based python game which follows the same rules as regular blackjack
 
 ## Features
+- create_deck() creates a deck of 52 cards and randomises them
+- hand_value(hand) calculates the total value of a hand
+- show_cards(cards) helps show cards in an aesthetic manner to the terminal
+- show_hands(player, dealer, reveal) helps hide one of the dealers cards while showing it only on the final hand
+- place_bet(balance) takes bets and validates them
+- get_move(can_double) reveals the moves one can make on any specific chance
+- play_round() is the game loop which is then used inside the main() loop
 
-* Standard Blackjack rules
-* Betting system with starting balance of `$5000`
-* Hit, Stand, and Double Down actions
-* Dealer AI (stands on 17)
-* ASCII playing cards display
+## How to run
 
-## Run
+1. Clone the repo:
 
-```bash
+git clone https://github.com/shezanusdf/blackjack
+
+2. Run the game
+
+cd blackjack
 python blackjack.py
-```
 
-## Rules
+## How to play
 
-* Get as close to **21** as possible without going over.
-* Face cards (J, Q, K) = **10**
-* Ace (A) = **1 or 11**
-* Dealer stands on **17**
-* Tie returns the bet
-
-## Requirements
-
-* Python 3.x
+Try to get as close as 21 without going over.
+face cards = 10
+ace = 11 or 1
 
 
